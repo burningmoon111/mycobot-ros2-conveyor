@@ -1,0 +1,16 @@
+Waiting for coral on the running belt
+coral intercept y=-0.0025 speed=0.008
+coral released at x=0.104 y=0.195 z=0.023, slot error=0.003
+gold advanced 0.0724 m in 8.518 sim seconds during transfer
+Waiting for gold on the running belt
+gold intercept y=-0.0025 speed=0.009
+gold released at x=0.042 y=0.218 z=0.023, slot error=0.003
+blue advanced 0.0721 m in 8.478 sim seconds during transfer
+Waiting for blue on the running belt
+blue intercept y=-0.0025 speed=0.009
+blue released at x=-0.024 y=0.219 z=0.023, slot error=0.002
+coral released at x=0.104 y=0.195 z=0.023, slot error=0.003
+gold released at x=0.042 y=0.218 z=0.023, slot error=0.003
+blue released at x=-0.024 y=0.219 z=0.023, slot error=0.002
+Belt speed range: 0.00850..0.00850 m/s (202 intervals)
+PASS: continuous feed and three verified tray placements.

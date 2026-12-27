@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.sort.lock
+*.pid
+build/
+install/
+log/
